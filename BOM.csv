@@ -1,0 +1,12 @@
+Part,Type,Quantity,Unit price (USD),Line total (USD),Link,Vendor,Funding,Notes
+RGB LED Strip,Part,2,80.00,160.00,https://www.adafruit.com/product/285,Adafruit,Grant,
+MOSFETs,Part,20,1.099,21.98,https://www.amazon.com/ALLECIN-IRLB8721-Transistors-IRLB8721PBF-Transistor/dp/B0CBKFT9DD/ref=sr_1_3?crid=1SZL427W5CSF3&dib=eyJ2IjoiMSJ9.xpAkMcFQPOEW_7E5gM1NFJ80gpzA2IeLYqO7F_q_n8h9Ek3MT96ZoqpB1uamOTQzrMqYoHilgDbuL9yZEtrVc0aqMqwPaYliVj5Zn4D4nfz8XPO_au7GEGAoIG-XW1-buOsW2Zi5vCA9PPX4ulM-2aj_ekNZLWsJPVFUnfhOmYVbiw-OsuauqmP2Zzm-SWyWjUuD-UoLJS14ZmFqe6PRjp1LJ_rV8qYzx5eLWnKaRmM.L20ev2AB60fP85ikZiKEqIBbV8hdwJGbFHC9VQR4-mo&dib_tag=se&keywords=mosfet&qid=1797184335&sprefix=mosfet%2Caps%2C218&sr=8-3&th=1,Amazon,Grant,
+Piezo Elements,Part,20,0.2745,5.49,https://www.amazon.com/Piutouyar-Acoustic-Transducer-Microphone-Elements/dp/B0F7KRNW2M/ref=sr_1_1_sspa?dib=eyJ2IjoiMSJ9.D1i84uv_pRymSzWzrSZ1WlPZp6B99nTfrJPEUiQYvh8mvsh1zkx8EauCZoXKP46yvaWp1BVTU9jRaf4UQrLQAhkhbdAi6evsECA8P21v0en9dD516KSxUB9KEtBO5jBquWWbCnV-kEMSdtK17hh6p4wipCMXBhmPIeInarSdyV-p7xYysbCcApiORn7wtEoCgIYe6tMDM5rrU8VSXFnHiRuC0PVPJwIKoc5Fcd8FGQfOImuBNZQuZb7lopP2x9FXOWgRVb2fwG07pcPAJu-0l1Sg9Gr35ER9aS-uv-sB2OE.sY13TmCo5aQ1MMJqnyohnTc81YKKGvKdmI8VTUi0mFg&dib_tag=se&keywords=piezo%2Belement&qid=1797184432&sr=8-1-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&th=1,Amazon,Grant,
+Potentiometer Knobs,Part,4,2.95,11.80,https://www.adafruit.com/product/5538,Adafruit,Grant,
+Linear Potentiometers,Part,12,1.95,23.40,https://www.adafruit.com/product/5281,Adafruit,Grant,
+Shipping,Shipping,1,6.94,6.94,,Adafruit,Grant,
+Sales Tax,Tax or fee,1,4.98,4.98,,Adafruit,Grant,
+Shipping,Shipping,1,,,,Amazon,Grant,
+Sales Tax,Tax or fee,1,,,,Amazon,Grant,
+Barrel Jack,Part,4,0.95,3.80,https://www.adafruit.com/product/373,Adafruit,Grant,
+Total,,,,238.39,,,,
